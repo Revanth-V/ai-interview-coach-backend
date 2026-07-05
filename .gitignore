@@ -1,0 +1,13 @@
+# Python environment and caches
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.pytest_cache/
+
+# Google ADK local configurations and secrets
+.env
+.agent/
+
+# Local documentation and personal logs
+notes.txt
